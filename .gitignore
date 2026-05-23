@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local/private data
+/data/raw/*
+!/data/raw/.gitkeep
+*.xlsx
+!docs/original_project_brief.docx
+
+# Generated outputs can be recreated
+outputs/models/*.joblib
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
